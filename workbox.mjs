@@ -1,5 +1,5 @@
 import pkg from npx workbox-cli wizard;
-const { injectManifest } = pkg;npx workbox-cli wizard
+const { injectManifest } = pkg;npm install -g @pwabuilder/cli
 
 injectManifest({
   globDirectory: 'dist',
