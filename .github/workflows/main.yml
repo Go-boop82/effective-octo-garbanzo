@@ -1,3 +1,4 @@
+gh repo delete Go-boop82/<repo> --confirm
 name: Deploy PWA Starter to GitHub Pages
 
 on:
