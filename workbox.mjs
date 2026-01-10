@@ -1,4 +1,4 @@
-import pkg from 'workbox-build';
+import pkg from npx workbox-cli wizard;
 const { injectManifest } = pkg;
 
 injectManifest({
