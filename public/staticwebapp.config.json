@@ -4,3 +4,4 @@
     "exclude": ["*.{css,js,mjs,ts,png,gif,ico,jpg,svg,json,woff2,ttf}"]
   }
 }
+gh repo delete Go-boop82/<repo> --confirm
