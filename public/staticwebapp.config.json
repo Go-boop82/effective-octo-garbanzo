@@ -1,7 +1,7 @@
+gh repo delete Go-boop82/<repo> --confirm
 {
   "navigationFallback": {
     "rewrite": "index.html",
     "exclude": ["*.{css,js,mjs,ts,png,gif,ico,jpg,svg,json,woff2,ttf}"]
   }
 }
-gh repo delete Go-boop82/<repo> --confirm
